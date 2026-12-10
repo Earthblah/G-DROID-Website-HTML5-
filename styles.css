@@ -8,7 +8,11 @@ body{
 .box1{
   width: 100vw;
   height: 30px;
-  background-color: rgb(19, 19, 19);
+  background-color: rgb(30, 30, 30);
+  
+  display: flex;       
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
 h1{
@@ -27,4 +31,8 @@ h2{
 	position: absolute;
     top: 40px;   
     right: 70px;
+}
+
+a{
+	color: rgb(133, 255, 255);
 }
